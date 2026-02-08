@@ -1,0 +1,12 @@
+<h2>Student List</h2>
+<a href="/create/">Add Student</a>
+
+<ul>
+{% for s in students %}
+  <li>
+    {{ s.name }} - {{ s.age }}
+    <a href="/update/{{ s.id }}/">Edit</a>
+    <a href="/delete/{{ s.id }}/">Delete</a>
+  </li>
+{% endfor %}
+</ul>

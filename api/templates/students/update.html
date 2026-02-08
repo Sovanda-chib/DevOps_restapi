@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Update Student</h1>
+
+<form method="post">
+    {% csrf_token %}
+
+    <label>Name</label><br>
+    <input type="text" name="name" value="{{ student.name }}" required><br><br>
+
+    <label>Age</label><br>
+    <input type="number" name="age" value="{{ student.age }}" required><br><br>
+
+    <label>Email</label><br>
+    <input type="email" name="email" value="{{ student.email }}" required><br><br>
+
+    <button class="btn btn-edit">Update</button>
+    <a href="/" class="btn btn-delete">Cancel</a>
+</form>
+{% endblock %}

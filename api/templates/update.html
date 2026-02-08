@@ -1,0 +1,8 @@
+<form method="post">
+    {% csrf_token %}
+    Name: <input name="name" value="{{ student.name }}"><br>
+    Age: <input name="age" value="{{ student.age }}"><br>
+    Email: <input name="email" value="{{ student.email }}"><br>
+    <button type="submit">Update</button>
+  </form>
+  
