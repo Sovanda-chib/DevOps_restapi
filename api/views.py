@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from django.http import JsonResponse
+from django.http import JsonResponse, HttpResponse
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 from .models import Student
@@ -119,3 +119,7 @@ def student_detail(request, pk):
 #     student = Student.objects.get(id = id)
 #     student.delete()
 #     return Response({'message': 'Student deleted successfully'})
+
+
+def greeting(request):
+    return HttpResponse("Welcome to Django")
